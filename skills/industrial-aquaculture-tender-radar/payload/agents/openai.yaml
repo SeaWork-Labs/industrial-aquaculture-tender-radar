@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "工厂化水产养殖招投标商机雷达"
+display_name_en: "Industrial Aquaculture Tender Radar"
+short_description: "工厂化水产养殖招中标快查，核验系统建设、设施设备和金额口径"
+description: "查询工厂化水产养殖基地建设、循环水养殖系统、陆基养殖设施及配套工程相关招中标线索。默认全国近30天第1页，按需核验养殖车间、循环水处理、生物过滤、养殖池槽、增氧、投饲、温控、监测控制、育苗、尾水处理、供电给排水、施工安装、验收和金额口径。区分工厂化循环水、陆基工厂化、海水工厂化、淡水工厂化和育苗车间项目。不把水产饲料、苗种采购、普通池塘改造、单纯设备采购或无明确工厂化养殖任务的通用工程默认归入。分析默认近6个月并披露样本边界，不补造养殖规模、产能、价格、工期或中标结论。"
+default_prompt: "使用 $industrial-aquaculture-tender-radar 查询工厂化水产养殖招投标商机，默认全国近30天第1页，并按需核验养殖模式、车间面积、循环水处理、设施设备、施工安装、验收和金额口径。"
+examples_zh:
+- "查询广东近30天工厂化水产养殖招投标商机，先展示第1页，并按循环水系统、养殖车间、育苗和尾水处理项目分类。"
+- "核验我提供的工厂化水产养殖建设公告，整理养殖模式、车间面积、养殖池槽、循环水处理、生物过滤、增氧、温控、监测控制、施工范围、工期、验收和价格口径。"
+- "分析工厂化水产养殖招中标情况，未指定时间时默认近6个月，区分循环水、陆基、海水、淡水和育苗车间项目，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find industrial aquaculture tenders in Guangdong from the past 30 days, starting with page one and grouping recirculating systems, farming workshops, hatcheries, and tailwater treatment."
+- "Check my industrial-aquaculture construction notice for farming model, workshop area, tanks, water treatment, biofiltration, aeration, temperature control, monitoring, construction scope, schedule, acceptance, and price basis."
+- "Analyze industrial-aquaculture tenders and awards, defaulting to the past six calendar months when unspecified, separating recirculating, land-based, marine, freshwater, and hatchery-workshop projects while disclosing coverage and price comparability limits."
+interface:
+  display_name: "工厂化水产养殖招投标商机雷达"
+  short_description: "工厂化水产养殖招中标快查，核验系统建设、设施设备和金额口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $industrial-aquaculture-tender-radar 查询工厂化水产养殖招投标商机，默认全国近30天第1页，并按需核验养殖模式、车间面积、循环水处理、设施设备、施工安装、验收和金额口径。"
